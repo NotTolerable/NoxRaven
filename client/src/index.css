@@ -1,0 +1,162 @@
+@import url('link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Text:ital,wght@0,400..800;1,400..800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #fefefe;
+  --foreground: #1a1625;
+  --card: #ffffff;
+  --card-foreground: #1a1625;
+  --popover: #ffffff;
+  --popover-foreground: #1a1625;
+  --primary: #19224e;
+  --primary-foreground: #ffffff;
+  --secondary: #f8fafc;
+  --secondary-foreground: #1a1625;
+  --muted: #f1f3f9;
+  --muted-foreground: #64748b;
+  --accent: #8b5cf6;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #f1f3f9;
+  --ring: #6366f1;
+  --chart-1: #8b5cf6;
+  --chart-2: #06b6d4;
+  --chart-3: #10b981;
+  --chart-4: #f59e0b;
+  --chart-5: #ef4444;
+  --chart-6: #e3e5e8;
+  --radius: 0.5rem;
+  
+  /* Nox Raven Brand Colors - Mystical Palette */
+  --nox-primary: #6366f1;
+  --nox-secondary: #8b5cf6;
+  --nox-accent: #a855f7;
+  --nox-dark: #4c1d95;
+  --midnight: #0f0f23;
+  --starlight: #e0e7ff;
+  --cosmic-purple: #7c3aed;
+  --nebula-pink: #ec4899;
+  
+  /* Font Family */
+  --font-inter: 'Inter', sans-serif;
+}
+
+.dark {
+  --background: #0f0f23;
+  --foreground: #e0e7ff;
+  --card: #1e1b4b;
+  --card-foreground: #e0e7ff;
+  --popover: #1e1b4b;
+  --popover-foreground: #e0e7ff;
+  --primary: #8b5cf6;
+  --primary-foreground: #ffffff;
+  --secondary: #312e81;
+  --secondary-foreground: #e0e7ff;
+  --muted: #312e81;
+  --muted-foreground: #a5b4fc;
+  --accent: #a855f7;
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #312e81;
+  --input: #312e81;
+  --ring: #8b5cf6;
+  --chart-1: #a855f7;
+  --chart-2: #06b6d4;
+  --chart-3: #10b981;
+  --chart-4: #f59e0b;
+  --chart-5: #ef4444;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-wix);
+  }
+}
+
+/* Starfield Animation */
+.starfield {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ /* background: linear-gradient(140deg, #080811 0%, #151b33 30%, #192252 50%, #1c233b 70%, #0a0b15 100%); */
+  background: linear-gradient(180deg, #040622 0%, #183b8b 100%);
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle 4s linear infinite;
+}
+
+.star:nth-child(odd) {
+  animation-delay: 2s;
+}
+
+@keyframes twinkle {
+  0%, 100% { 
+    opacity: 0.3; 
+    transform: scale(1); 
+  }
+  50% { 
+    opacity: 1; 
+    transform: scale(1.2); 
+  }
+}
+
+@keyframes float {
+  0%, 100% { 
+    transform: translateY(0px); 
+  }
+  50% { 
+    transform: translateY(-20px); 
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.gradient-overlay {
+  background: linear-gradient(135deg, rgba(15,15,35,0.95) 0%, rgba(30,27,75,0.9) 30%, rgba(49,46,129,0.85) 50%, rgba(30,27,75,0.9) 70%, rgba(15,15,35,0.95) 100%);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--nox-blue);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--nox-dark);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus styles */
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+}

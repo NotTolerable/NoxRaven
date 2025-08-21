@@ -1,0 +1,43 @@
+Please build a professional, modern, and mobile-responsive website for Nox Raven, a digital marketing agency that specializes in website development and local SEO services. The website must be created using HTML, CSS, and JavaScript, or a similar frontend tech stack. The visual theme should be inspired by a midnight sky aesthetic—use colors like midnight blue (#191970), soft gradients, and subtle celestial elements (e.g., stars or abstract patterns) to make the site visually appealing. However, avoid a fully dark theme—the tone should be cool, professional, and slightly creative, not overly dark or edgy. Prioritize clean design, high readability, and user experience.
+
+The site should be SEO-optimized with semantic HTML structure, proper meta tags (title, description, canonical URL), alt tags for all images, fast-loading assets, mobile responsiveness, and clear heading hierarchy (H1–H3). Internal linking between pages like Services, Blog, and Contact should also be present.
+
+The website must contain the following sections and features:
+
+Hero Section with a bold headline like “Dominate Your Digital Space with Nox Raven,” a subheadline emphasizing growth through design and SEO, and a prominent CTA button (“Get a Free Consultation”).
+
+About Us section that briefly explains Nox Raven’s mission and approach—professional, results-driven, and focused on long-term client success.
+
+Services or Packages section with 3 visually distinct packages:
+
+Starter Website Package ($2,500–$3,500): Custom 5-page website with mobile optimization and on-page SEO.
+
+Local SEO Boost Package ($4,500–$6,500): Includes Starter plus Google My Business setup, local citations, and map ranking strategies.
+
+Full Growth Suite ($8,000–$12,000): Everything in Local SEO Boost plus ongoing SEO, content strategy, reputation management, and lead funnel integration.
+
+Why Choose Us section with 3–4 bullet points highlighting benefits like transparent pricing, ROI-focused strategies, fast communication, and technical excellence.
+
+Client Testimonials carousel or grid showing real or placeholder reviews.
+
+Blog Page accessible via navbar, which displays a list of blog posts sorted by date with featured images, tags, and summaries. Each blog post should have its own dedicated page with proper SEO structure (title, meta description, Open Graph tags, etc.).
+
+Contact Us section with a simple, responsive contact form (name, email, message), phone number, email address, and optionally an embedded Google Map.
+
+Footer with social media icons, copyright notice, quick links, and a short brand message.
+
+In addition, create a secure Admin Dashboard, accessible via /admin or a similar route, with login authentication. This dashboard should include functionality for managing blog content:
+
+Ability to create, edit, publish/unpublish, and delete blog posts.
+
+Blog posts should support rich text content, featured images, tags/categories, and SEO fields (title/meta).
+
+A simple dashboard homepage showing total blog posts, most recent posts, and (optional) form submissions viewer.
+
+Implement basic login/logout functionality with a password (no need for full user roles at this stage).
+
+Store data using a lightweight method like localStorage or JSON for now, or optionally integrate with Firebase, SQLite, or a simple backend if supported.
+
+Use clean and intuitive UI/UX in the admin area—sidebar navigation, dashboard cards, form validation, etc. Keep the interface professional yet simple for non-technical users to manage content.
+
+The site should be modular and scalable, so future additions like email newsletter integration, post scheduling, or analytics widgets can be added easily.
